@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "TE0790_Adapter")(type "KiCad")(uri "${KIPRJMOD}/TE0790_Adapter.pretty")(options "")(descr "TE0790 adaptor footprintleri"))
+)
